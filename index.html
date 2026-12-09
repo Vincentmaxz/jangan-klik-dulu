@@ -1,0 +1,206 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Jangan Klik Dulu! — Don't Tap Yet! | Satu Hari di HP Ibu</title>
+  <meta name="description" content="Bilingual Indonesian family anti-scam game: spot warning signs, decide scam or safe, and choose the safest response. Built for POIDH Bounty #1586.">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Jangan Klik Dulu! — Don't Tap Yet!">
+  <meta property="og:description" content="One Day in Mom's Phone: protect Ibu from AI scams. Built for POIDH Bounty #1586.">
+  <meta property="og:image" content="https://vincentmaxz.github.io/jangan-klik-dulu/og.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Jangan Klik Dulu — Don't Tap Yet, POIDH Bounty 1586 game artwork">
+  <meta property="og:url" content="https://vincentmaxz.github.io/jangan-klik-dulu/">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Jangan Klik Dulu! — Don't Tap Yet!">
+  <meta name="twitter:description" content="One Day in Mom's Phone: an Indonesian family anti-scam game for POIDH Bounty #1586.">
+  <meta name="twitter:image" content="https://vincentmaxz.github.io/jangan-klik-dulu/og.png">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23145c43'/%3E%3Cpath d='M18 14h28v36H18z' fill='%23fff7e6'/%3E%3Cpath d='M24 24h16M24 32h11' stroke='%23c2410c' stroke-width='5' stroke-linecap='round'/%3E%3C/svg%3E">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#main" data-i18n="skip">Lewati ke permainan · Skip to game</a>
+  <div class="page-shell">
+    <header class="topbar" aria-label="Pengaturan / Settings">
+      <a class="brand" href="./" aria-label="Jangan Klik Dulu home">
+        <span class="brand-mark" aria-hidden="true">✋</span>
+        <span><strong>Jangan Klik Dulu!</strong><small>Don't Tap Yet!</small></span>
+      </a>
+      <div class="controls">
+        <div class="segmented" role="group" aria-label="Bahasa / Language">
+          <button type="button" data-lang="both" aria-pressed="true">ID+EN</button>
+          <button type="button" data-lang="id" aria-pressed="false">ID</button>
+          <button type="button" data-lang="en" aria-pressed="false">EN</button>
+        </div>
+        <button class="icon-button" id="textSizeButton" type="button" aria-pressed="false" aria-label="Perbesar teks / Enlarge text">A+</button>
+      </div>
+    </header>
+
+    <main id="main">
+      <section id="startScreen" class="screen start-screen" aria-labelledby="gameTitle">
+        <div class="hero-copy">
+          <p class="eyebrow" data-i18n="eyebrow">Latihan anti-penipuan keluarga · Family anti-scam practice</p>
+          <h1 id="gameTitle">Jangan Klik Dulu!<span>Don't Tap Yet!</span></h1>
+          <p class="subtitle"><strong>Satu Hari di HP Ibu</strong><span>One Day in Mom's Phone</span></p>
+          <p class="lead" data-i18n="lead">HP Ibu berdering terus hari ini. Bantu Ibu mengenali tanda bahaya, memutuskan aman atau penipuan, lalu memilih langkah paling aman.</p>
+          <p class="lead gloss" data-i18n="leadEn">Mom's phone keeps buzzing today. Help her spot warning signs, decide scam or safe, and choose the safest next step.</p>
+          <div class="how-grid" aria-label="Cara bermain / How to play">
+            <div><span>1</span><p data-i18n="how1">Ketuk tanda yang mencurigakan</p></div>
+            <div><span>2</span><p data-i18n="how2">Pilih Penipuan atau Aman</p></div>
+            <div><span>3</span><p data-i18n="how3">Pilih langkah paling aman</p></div>
+          </div>
+          <button id="startButton" class="primary-button" type="button"><span data-i18n="start">Mulai membantu Ibu</span><span aria-hidden="true">→</span></button>
+          <p class="microcopy" data-i18n="startNote">10 pesan · tanpa timer · tanpa akun · semua nama dan merek fiktif</p>
+        </div>
+
+        <div class="hero-art" aria-hidden="true">
+          <svg viewBox="0 0 520 560" role="img" aria-label="">
+            <defs>
+              <linearGradient id="sky" x1="0" x2="1" y1="0" y2="1"><stop offset="0" stop-color="#ffe8b8"/><stop offset="1" stop-color="#bfe3cf"/></linearGradient>
+              <linearGradient id="phone" x1="0" x2="1"><stop offset="0" stop-color="#fffdf6"/><stop offset="1" stop-color="#ffe9c7"/></linearGradient>
+            </defs>
+            <rect x="18" y="18" width="484" height="524" rx="42" fill="url(#sky)"/>
+            <circle cx="430" cy="92" r="48" fill="#f4b942" opacity=".75"/>
+            <path d="M42 468c72-52 126-18 188-44s116-62 248-24v142H42z" fill="#2f7d5b" opacity=".28"/>
+            <g transform="rotate(-5 260 285)">
+              <rect x="142" y="58" width="236" height="454" rx="38" fill="#173f35"/>
+              <rect x="158" y="82" width="204" height="406" rx="28" fill="url(#phone)"/>
+              <rect x="218" y="66" width="84" height="12" rx="6" fill="#0d2d25"/>
+              <text x="260" y="132" text-anchor="middle" font-size="25" font-weight="800" fill="#145c43">HP Ibu</text>
+              <rect x="182" y="154" width="156" height="74" rx="18" fill="#ffffff" stroke="#d8c7a5"/>
+              <circle cx="210" cy="181" r="15" fill="#f2b880"/><path d="M196 178c4-16 24-18 29 0-8-6-21-6-29 0" fill="#5b3a29"/>
+              <path d="M236 174h76M236 194h54" stroke="#8a6d4b" stroke-width="7" stroke-linecap="round"/>
+              <rect x="196" y="248" width="128" height="48" rx="24" fill="#c2410c"/>
+              <text x="260" y="279" text-anchor="middle" font-size="19" font-weight="800" fill="#fff">TAHAN DULU</text>
+              <rect x="182" y="322" width="156" height="58" rx="18" fill="#dff3e7"/>
+              <path d="M204 351l14 14 28-30" fill="none" stroke="#177245" stroke-width="8" stroke-linecap="round"/>
+              <path d="M262 342h52M262 362h38" stroke="#52705f" stroke-width="7" stroke-linecap="round"/>
+              <circle cx="260" cy="444" r="17" fill="#fff" stroke="#b9a888" stroke-width="4"/>
+            </g>
+            <g transform="translate(62 318)">
+              <circle cx="58" cy="42" r="34" fill="#f2b880"/>
+              <path d="M24 42c2-38 66-42 70 0-18-14-50-14-70 0" fill="#e9e2d5"/>
+              <circle cx="46" cy="42" r="4" fill="#33251d"/><circle cx="70" cy="42" r="4" fill="#33251d"/>
+              <path d="M47 59c7 6 16 6 23 0" fill="none" stroke="#8a4b32" stroke-width="4" stroke-linecap="round"/>
+              <path d="M18 142c4-48 76-48 82 0l8 58H10z" fill="#7c3aed"/>
+              <path d="M30 112c18 12 40 12 58 0" fill="none" stroke="#f4b942" stroke-width="8"/>
+              <path d="M96 116l48-34" stroke="#f2b880" stroke-width="20" stroke-linecap="round"/>
+              <circle cx="150" cy="76" r="17" fill="#f2b880"/>
+            </g>
+            <g font-family="system-ui,sans-serif" font-weight="800">
+              <rect x="330" y="392" width="132" height="54" rx="27" fill="#fff7e6" stroke="#d8c7a5"/>
+              <text x="396" y="426" text-anchor="middle" font-size="20" fill="#145c43">S.T.O.P.</text>
+            </g>
+          </svg>
+        </div>
+      </section>
+
+      <section id="gameScreen" class="screen game-screen" hidden aria-labelledby="roundHeading">
+        <div class="game-topline">
+          <div>
+            <p id="progressText" class="progress-text">Pesan 1 dari 10 · Message 1 of 10</p>
+            <div class="progress-track" role="progressbar" id="progressBar" aria-label="Kemajuan / Progress" aria-valuemin="0" aria-valuemax="10" aria-valuenow="0"><span id="progressFill"></span></div>
+          </div>
+          <div class="score-pill" aria-label="Skor / Score"><span data-i18n="score">Skor</span><strong id="scoreValue">0</strong></div>
+        </div>
+
+        <article class="message-card" aria-labelledby="roundHeading">
+          <div class="message-meta">
+            <span id="channelBadge" class="channel-badge">WhatsApp</span>
+            <span id="messageTime">07.12</span>
+          </div>
+          <h2 id="roundHeading" tabindex="-1"></h2>
+          <p id="senderText" class="sender"></p>
+          <div id="mediaCard" class="media-card" hidden>
+            <div class="media-icon" id="mediaIcon" aria-hidden="true">▶</div>
+            <div>
+              <strong id="mediaTitle"></strong>
+              <p id="mediaNote"></p>
+            </div>
+            <button id="listenButton" class="secondary-button" type="button" hidden></button>
+          </div>
+          <p id="messageText" class="message-text"></p>
+          <p id="messageGloss" class="message-gloss"></p>
+          <p class="simulation-note" data-i18n="simulation">Simulasi aman: tautan dan nomor di pesan tidak aktif.</p>
+        </article>
+
+        <section class="decision-panel" aria-labelledby="signsHeading">
+          <h3 id="signsHeading" data-i18n="signsHeading">1. Ketuk tanda yang mencurigakan</h3>
+          <p class="instruction" data-i18n="signsInstruction">Pilih semua yang menurutmu tanda bahaya. Boleh tidak memilih apa pun.</p>
+          <div id="chipGrid" class="chip-grid"></div>
+        </section>
+
+        <section class="decision-panel" aria-labelledby="verdictHeading">
+          <h3 id="verdictHeading" data-i18n="verdictHeading">2. Pesan ini penipuan atau aman?</h3>
+          <div class="verdict-grid">
+            <button id="scamButton" class="verdict-button scam" type="button" aria-pressed="false"><span aria-hidden="true">⚠</span><span data-i18n="scam">Penipuan</span><small>Scam</small></button>
+            <button id="safeButton" class="verdict-button safe" type="button" aria-pressed="false"><span aria-hidden="true">✓</span><span data-i18n="safe">Aman</span><small>Safe</small></button>
+          </div>
+        </section>
+
+        <section id="responsePanel" class="decision-panel" hidden aria-labelledby="responseHeading">
+          <h3 id="responseHeading" data-i18n="responseHeading">3. Apa langkah paling aman?</h3>
+          <div id="responseGrid" class="response-grid"></div>
+        </section>
+
+        <section id="feedbackPanel" class="feedback-panel" hidden aria-labelledby="feedbackHeading">
+          <div class="feedback-head">
+            <h3 id="feedbackHeading" tabindex="-1"></h3>
+            <strong id="roundScore"></strong>
+          </div>
+          <div id="feedbackBody"></div>
+          <div class="stop-box">
+            <strong>S.T.O.P.</strong>
+            <p id="stopText"></p>
+          </div>
+          <p class="source-line"><span data-i18n="source">Sumber resmi</span>: <a id="sourceLink" href="#" target="_blank" rel="noopener noreferrer"></a></p>
+          <button id="nextButton" class="primary-button" type="button"></button>
+        </section>
+        <p id="liveStatus" class="sr-only" aria-live="polite"></p>
+      </section>
+
+      <section id="endScreen" class="screen end-screen" hidden aria-labelledby="endHeading">
+        <p class="eyebrow" data-i18n="endEyebrow">Satu hari selesai · One day complete</p>
+        <h2 id="endHeading" tabindex="-1"></h2>
+        <div class="final-score"><strong id="finalScore">0</strong><span>/100</span></div>
+        <p id="gradeText" class="grade"></p>
+        <div id="breakdownGrid" class="breakdown-grid"></div>
+
+        <section class="family-box" aria-labelledby="codeHeading">
+          <h3 id="codeHeading" data-i18n="codeHeading">Buat kata sandi keluarga</h3>
+          <p data-i18n="codeText">Sepakati satu kata yang hanya keluarga tahu. Minta kata itu sebelum transfer darurat.</p>
+          <label for="codeWord" data-i18n="codeLabel">Contoh kata sandi keluarga (tidak disimpan/dibagikan)</label>
+          <input id="codeWord" type="text" autocomplete="off" maxlength="40" placeholder="mis. rendang-biru">
+        </section>
+
+        <section class="cheat-sheet" aria-labelledby="cheatHeading">
+          <h3 id="cheatHeading" data-i18n="cheatHeading">Kartu S.T.O.P. untuk Ibu</h3>
+          <ol>
+            <li><strong>S</strong><span data-i18n="stopS">Sadari kejanggalan: urgensi, rahasia, janji terlalu bagus.</span></li>
+            <li><strong>T</strong><span data-i18n="stopT">Tahan diri: jangan transfer atau klik saat panik.</span></li>
+            <li><strong>O</strong><span data-i18n="stopO">Observasi: cek nomor lama, aplikasi, dan kanal resmi.</span></li>
+            <li><strong>P</strong><span data-i18n="stopP">Proteksi data: OTP, PIN, kata sandi, dan seed phrase jangan dibagikan.</span></li>
+          </ol>
+        </section>
+
+        <div class="share-grid">
+          <a id="whatsappShare" class="share-button whatsapp" href="#" target="_blank" rel="noopener noreferrer" data-i18n="shareWa">Bagikan ke WhatsApp</a>
+          <button id="nativeShare" class="share-button" type="button" data-i18n="shareNative">Bagikan skor</button>
+          <button id="copyShare" class="share-button" type="button" data-i18n="copyShare">Salin tautan skor</button>
+        </div>
+        <p id="shareStatus" class="share-status" aria-live="polite"></p>
+        <button id="againButton" class="primary-button" type="button" data-i18n="again">Main lagi dengan pesan baru</button>
+      </section>
+    </main>
+
+    <footer>
+      <p><span data-i18n="footerSafety">Simulasi edukasi. Semua tokoh, merek, nomor, dan domain fiktif; tidak ada data yang dikumpulkan.</span></p>
+      <p><a href="https://poidh.xyz/base/bounty/1586" target="_blank" rel="noopener noreferrer">POIDH Bounty #1586</a> · <span data-i18n="footerMit">Kode sumber berlisensi MIT</span></p>
+    </footer>
+  </div>
+  <script src="scenarios.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
